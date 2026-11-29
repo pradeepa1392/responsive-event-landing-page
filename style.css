@@ -1,0 +1,626 @@
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f3f7fc;
+    color: #14213d;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+}
+
+.navbar {
+    max-width: 1300px;
+    margin: auto;
+    padding: 20px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #14213d;
+}
+
+.logo span {
+    color: #1687e8;
+    margin-right: 8px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #52627a;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #0789db;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    max-width: 1300px;
+    margin: auto;
+    padding: 100px 30px;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.hero-badge {
+    background: #dff1ff;
+    color: #0789db;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin: 25px 0;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #08a89d, #2788df);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero-content > p {
+    color: #52627a;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 12px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: linear-gradient(90deg, #078bdc, #5145e8);
+    color: white;
+}
+
+.primary-btn:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 100, 220, 0.2);
+}
+
+.secondary-btn {
+    background: white;
+    color: #14213d;
+    border: 1px solid #d5deeb;
+}
+
+.secondary-btn:hover {
+    transform: translateY(-5px);
+    background: #e7f3ff;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 60px;
+    margin-top: 45px;
+    border-top: 1px solid #dce4ee;
+    padding-top: 25px;
+}
+
+.hero-stats h2 {
+    font-size: 26px;
+}
+
+.hero-stats p {
+    font-size: 14px;
+    color: #52627a;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    animation: floatImage 4s ease-in-out infinite;
+}
+
+
+/* =========================
+   CSS ANIMATION
+========================= */
+
+@keyframes floatImage {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+}
+
+
+/* =========================
+   COMMON SECTIONS
+========================= */
+
+.section {
+    max-width: 1300px;
+    margin: auto;
+    padding: 90px 30px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading span {
+    color: #078bdc;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #66758b;
+}
+
+
+/* =========================
+   FEATURES SECTION
+========================= */
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.feature-card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #e1e9f2;
+    transition: 0.4s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #66758b;
+    font-size: 14px;
+}
+
+
+/* =========================
+   SPEAKERS SECTION
+========================= */
+
+.speakers-section {
+    background: #eaf2fb;
+    max-width: 100%;
+}
+
+.speakers-section .section-heading,
+.speakers-grid {
+    max-width: 1240px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.speakers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.speaker-card {
+    background: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+    transition: 0.4s;
+}
+
+.speaker-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.speaker-card img {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 20px;
+    border: 5px solid #dff1ff;
+}
+
+.speaker-card h3 {
+    font-size: 20px;
+}
+
+.speaker-card p {
+    color: #078bdc;
+    font-weight: 600;
+}
+
+.speaker-card span {
+    color: #66758b;
+    font-size: 13px;
+}
+
+
+/* =========================
+   SCHEDULE SECTION
+========================= */
+
+.schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.schedule-card {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    border-left: 5px solid #078bdc;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+.schedule-card:hover {
+    transform: translateX(8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.day {
+    background: #dff1ff;
+    color: #078bdc;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.schedule-card h3 {
+    margin-top: 20px;
+}
+
+.schedule-card p {
+    color: #66758b;
+    margin: 10px 0;
+}
+
+.time {
+    color: #078bdc;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   REGISTRATION SECTION
+========================= */
+
+.registration-section {
+    background: linear-gradient(120deg, #14213d, #164b78);
+    padding: 90px 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.registration-content {
+    color: white;
+    max-width: 450px;
+}
+
+.registration-content > span {
+    background: #1e9a88;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.registration-content h2 {
+    font-size: 38px;
+    margin: 25px 0;
+}
+
+.registration-content p {
+    color: #d2dfed;
+}
+
+.registration-form {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 430px;
+}
+
+.registration-form h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.registration-form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.registration-form input,
+.registration-form select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d5deeb;
+    border-radius: 10px;
+    font-family: inherit;
+    outline: none;
+}
+
+.registration-form input:focus,
+.registration-form select:focus {
+    border-color: #078bdc;
+}
+
+.registration-form button {
+    width: 100%;
+    margin-top: 25px;
+    font-family: inherit;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: white;
+    padding: 50px 30px 20px;
+}
+
+.footer-content {
+    max-width: 1250px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer h3,
+.footer h4 {
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #66758b;
+    font-size: 14px;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-links a {
+    color: #078bdc;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    transform: translateY(-3px);
+    color: #5145e8;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #e1e9f2;
+    margin-top: 35px;
+    padding-top: 20px;
+    color: #66758b;
+    font-size: 13px;
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 70px 30px;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .registration-section {
+        gap: 40px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 50px 20px;
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-stats {
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+
+    .hero-stats h2 {
+        font-size: 22px;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .section {
+        padding: 60px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .features-grid,
+    .speakers-grid,
+    .schedule-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .registration-section {
+        padding: 60px 20px;
+    }
+
+    .registration-content h2 {
+        font-size: 30px;
+    }
+
+    .registration-form {
+        padding: 25px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .social-links {
+        flex-wrap: wrap;
+    }
+
+}
